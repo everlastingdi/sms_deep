@@ -13,3 +13,4 @@
 - 2026-11-11: maintenance & housekeeping
 - 2026-11-18: maintenance & housekeeping
 - 2026-11-25: maintenance & housekeeping
+- 2026-12-02: maintenance & housekeeping
