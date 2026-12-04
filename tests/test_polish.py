@@ -39,3 +39,8 @@ def test_polish_case_38():
 def test_polish_case_44():
     assert 1 + 1 == 2
 
+
+
+def test_polish_case_50():
+    assert 1 + 1 == 2
+
